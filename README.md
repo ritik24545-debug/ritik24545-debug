@@ -91,9 +91,8 @@ A smart campus-based system where users can:
 ## 📫 Connect With Me
 
 * GitHub: https://github.com/ritik24545-debug
-* LinkedIn: Add your LinkedIn profile here
-* Email: Add your professional email here
-
+* LinkedIn: https://www.linkedin.com/in/ritik-kashyap-11432b388?utm_source=share_via&utm_content=profile&utm_medium=member_android
+* Email: ritik24545@gmail.com
 ---
 
 ## 📊 GitHub Stats
